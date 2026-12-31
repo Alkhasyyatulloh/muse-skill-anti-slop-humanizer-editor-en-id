@@ -1,5 +1,9 @@
 # Anti Slop Humanizer Editor English Indonesian Skill for Muse AI
 
+![Animated demo](demo.gif)
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 An anti slop humanizer editor English Indonesian skill for Muse AI that edits AI drafts in English or Indonesian to remove machine-made habits while keeping facts and voice.
 
 This anti slop humanizer editor English Indonesian is for creators and builders who use Muse AI and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable anti slop humanizer editor English Indonesian workflow instead of improvising each time.
